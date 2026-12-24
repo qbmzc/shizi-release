@@ -2,7 +2,7 @@
 
 给 3~6 岁孩子的识字 APP（安卓，离线，无广告）。每个字都走一遍“认、玩、写、说、画”，学会的字会飞进画里，变成会动的东西。
 
-**[下载最新安装包](https://github.com/qbmzc/shizi-release/releases/latest/download/zibianbian.apk)**
+**[下载最新安装包](https://github.com/qbmzc/shizi-release/releases/latest)**
 
 安卓 7.0 以上可以装。新版直接覆盖安装，学习记录会保留。装好以后，在右上角的锁（家长页）里点“检查更新”就能升级。
 
